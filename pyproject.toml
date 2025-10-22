@@ -32,7 +32,7 @@ dependencies = [
   "django-agnocomplete==2.2.0",
   "django-environ==0.12.0",
   "django-probes==1.7.0",
-  "Pillow==11.3.0",
+  "Pillow==11.2.1",
   "psycopg==3.2.9",
   "requests==2.32.4",
   "rcssmin==1.2.1",
@@ -44,7 +44,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "hatch==1.14.1",
-  "ruff==0.12.1",
+  "ruff==0.12.0",
   "djlint==1.36.4",
   "mkdocs==1.6.1",
   "mkdocs-material==9.6.14",
@@ -65,7 +65,7 @@ test = [
   "moto[s3]==5.1.6"
 ]
 docker = [
-  "uvicorn==0.35.0",
+  "uvicorn==0.34.3",
 ]
 s3 = [
   "django-storages[s3]==1.14.6",
