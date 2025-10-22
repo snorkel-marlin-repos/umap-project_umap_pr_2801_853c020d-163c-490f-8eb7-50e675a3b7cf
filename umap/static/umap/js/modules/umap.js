@@ -2,6 +2,7 @@ import {
   DomUtil,
   Util as LeafletUtil,
   latLngBounds,
+  stamp,
 } from '../../vendors/leaflet/leaflet-src.esm.js'
 import {
   uMapAlert as Alert,
@@ -511,6 +512,10 @@ export default class Umap {
     }
     if (Utils.usableOption(this.properties, key)) return this.properties[key]
     return SCHEMA[key]?.default
+  }
+
+  getColor() {
+    return this.getProperty('color')
   }
 
   getOption(key, feature) {
@@ -1469,7 +1474,7 @@ export default class Umap {
 
   eachFeature(callback) {
     this.datalayers.browsable().map((datalayer) => {
-      if (datalayer.isVisible()) datalayer.features.forEach(callback)
+      if (datalayer.isVisible()) datalayer.eachFeature(callback)
     })
   }
 
